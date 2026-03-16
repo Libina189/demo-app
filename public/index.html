@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Items Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Items Manager</h1>
+      <p class="subtitle">Full-stack CRUD demo with SQLite</p>
+    </header>
+
+    <section class="form-section">
+      <h2 id="form-title">Add Item</h2>
+      <form id="item-form">
+        <input type="hidden" id="item-id" value="">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Enter item name">
+          <label for="father">Father</label>
+          <input type="text" id="father" name="father" placeholder="Enter father name">
+          <label for="mother">Mother</label>
+          <input type="text" id="mother" name="mother" placeholder="Enter mother name">
+          <label for="spouse">Spouse</label>
+          <input type="text" id="spouse" name="spouse" placeholder="Enter spouse name">
+        </div>
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="3" placeholder="Optional description"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="submit-btn">Add Item</button>
+          <button type="button" id="cancel-btn" class="secondary" style="display: none;">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Items</h2>
+      <div id="items-list" class="items-list">
+        <p id="empty-state" class="empty-state">No items yet. Add one above!</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
